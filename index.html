@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fitness Challenge Community</title>
+    <meta
+      name="description"
+      content="A professional project website for Fitness Challenge Community, a social fitness app for logging workouts, joining challenges, tracking progress, and syncing wearable data."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Fitness Challenge Community home">
+        <span class="brand-mark">FC</span>
+        <span>Fitness Challenge Community</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a href="#features">Features</a>
+        <a href="#experience">Experience</a>
+        <a href="#live">Live App</a>
+        <a href="#technology">Technology</a>
+        <a href="#pricing">Premium</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Social fitness app for teams, trainers, and communities</p>
+          <h1>Fitness Challenge Community</h1>
+          <p class="hero-copy">
+            Log workouts, sync wearables, compare progress photos, and compete in motivating group challenges with
+            live leaderboards and trainer-led plans.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#features">Explore Platform</a>
+            <a class="button secondary" href="#technology">View Tech Stack</a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Platform highlights">
+            <div>
+              <dt>24/7</dt>
+              <dd>Activity sync</dd>
+            </div>
+            <div>
+              <dt>3+</dt>
+              <dd>Wearable sources</dd>
+            </div>
+            <div>
+              <dt>Live</dt>
+              <dd>Challenge ranks</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-label="Fitness app dashboard preview">
+          <div class="phone-shell">
+            <div class="phone-top">
+              <span></span>
+            </div>
+            <div class="screen">
+              <div class="screen-header">
+                <div>
+                  <span class="muted">Today</span>
+                  <strong>Push Day</strong>
+                </div>
+                <span class="streak">18 day streak</span>
+              </div>
+
+              <div class="activity-ring">
+                <span>82%</span>
+                <small>Goal</small>
+              </div>
+
+              <div class="mini-grid">
+                <div>
+                  <span>Steps</span>
+                  <strong>9,842</strong>
+                </div>
+                <div>
+                  <span>Calories</span>
+                  <strong>614</strong>
+                </div>
+              </div>
+
+              <div class="challenge-card">
+                <span>Summer Shred</span>
+                <strong>#2 on leaderboard</strong>
+                <div class="progress">
+                  <span style="width: 74%"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-card leaderboard-preview">
+            <span class="card-label">Live leaderboard</span>
+            <ol>
+              <li><span>Arya</span><strong>1,240 pts</strong></li>
+              <li><span>You</span><strong>1,118 pts</strong></li>
+              <li><span>Maya</span><strong>1,060 pts</strong></li>
+            </ol>
+          </div>
+
+          <div class="dashboard-card photo-preview">
+            <span class="card-label">Progress comparison</span>
+            <div class="photo-pair">
+              <span>Before</span>
+              <span>After</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="section-heading">
+          <p class="eyebrow">Project objective</p>
+          <h2>Build a connected fitness community that keeps people accountable.</h2>
+        </div>
+        <p>
+          The platform combines workout logging, group challenges, wearable data, social motivation, and trainer support
+          into one web and mobile experience.
+        </p>
+      </section>
+
+      <section class="section feature-section" id="features">
+        <div class="section-heading center">
+          <p class="eyebrow">Core capabilities</p>
+          <h2>Everything users need to compete, improve, and stay consistent.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="icon">01</span>
+            <h3>Workout Logging</h3>
+            <p>Track custom exercises, sets, reps, cardio metrics, personal records, and workout history.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon">02</span>
+            <h3>Group Challenges</h3>
+            <p>Create challenges with join links, rules, duration, scoring systems, countdowns, and participant tracking.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon">03</span>
+            <h3>Progress Photos</h3>
+            <p>Compare before-and-after photos side by side with private galleries, timelines, and visibility controls.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon">04</span>
+            <h3>Wearable Sync</h3>
+            <p>Import steps, calories, heart rate, and activity data from Fitbit, Apple Health, and Garmin.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon">05</span>
+            <h3>Social Feed</h3>
+            <p>Share completed workouts, celebrate streaks, like friends' activity, and comment inside the community feed.</p>
+          </article>
+          <article class="feature-card">
+            <span class="icon">06</span>
+            <h3>Analytics Dashboard</h3>
+            <p>Visualize volume, frequency, PRs, activity trends, body metrics, and challenge performance over time.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience-section" id="experience">
+        <div class="section">
+          <div class="section-heading">
+            <p class="eyebrow">User experience</p>
+            <h2>A native-feeling app journey from daily logging to community wins.</h2>
+          </div>
+
+          <div class="timeline">
+            <article>
+              <span>1</span>
+              <h3>Join or create</h3>
+              <p>Users start a challenge, define rules and entry options, then invite friends through shareable codes.</p>
+            </article>
+            <article>
+              <span>2</span>
+              <h3>Log and sync</h3>
+              <p>Workouts can be entered manually, saved offline, or imported automatically from connected devices.</p>
+            </article>
+            <article>
+              <span>3</span>
+              <h3>Track progress</h3>
+              <p>Participants compare photos, monitor streaks, earn badges, and review personal analytics.</p>
+            </article>
+            <article>
+              <span>4</span>
+              <h3>Compete and reward</h3>
+              <p>Leaderboards recalculate after every activity, while premium plans and prize pools are handled through Stripe.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section live-section" id="live">
+        <div class="section-heading center">
+          <p class="eyebrow">Real-time database demo</p>
+          <h2>Log workouts and watch the leaderboard update live.</h2>
+        </div>
+
+        <div class="live-layout">
+          <form class="live-form" data-workout-form>
+            <h3>Add Workout</h3>
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Workout
+              <input type="text" name="workout" placeholder="Leg day, running, yoga..." required />
+            </label>
+            <div class="form-row">
+              <label>
+                Points
+                <input type="number" name="points" min="1" max="500" value="50" required />
+              </label>
+              <label>
+                Streak
+                <input type="number" name="streak" min="0" max="365" value="1" required />
+              </label>
+            </div>
+            <button class="button primary" type="submit">Save Workout</button>
+            <p class="form-status" data-form-status>Connected to live database.</p>
+          </form>
+
+          <div class="live-board">
+            <div class="live-card">
+              <div class="live-card-header">
+                <h3>Leaderboard</h3>
+                <span class="live-pill" data-live-status>Live</span>
+              </div>
+              <ol class="live-list" data-leaderboard></ol>
+            </div>
+
+            <div class="live-card">
+              <div class="live-card-header">
+                <h3>Activity Feed</h3>
+                <span class="live-pill secondary">Recent</span>
+              </div>
+              <ul class="activity-list" data-feed></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section tech-section" id="technology">
+        <div class="section-heading center">
+          <p class="eyebrow">Technology plan</p>
+          <h2>Modern architecture for web, mobile, automation, and media-heavy workflows.</h2>
+        </div>
+
+        <div class="tech-layout">
+          <div class="tech-panel">
+            <h3>Frontend</h3>
+            <p>React.js dashboard for the web and React Native for a responsive mobile app experience.</p>
+          </div>
+          <div class="tech-panel">
+            <h3>Backend</h3>
+            <p>Node.js and Express REST API with scheduled jobs for leaderboard recalculation and reminders.</p>
+          </div>
+          <div class="tech-panel">
+            <h3>Database</h3>
+            <p>MongoDB schemas for workouts, challenges, members, plans, progress photos, and activity events.</p>
+          </div>
+          <div class="tech-panel">
+            <h3>Integrations</h3>
+            <p>OAuth-based Fitbit and Garmin connections, Apple HealthKit sync, Cloudinary media, and Stripe payments.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="premium-section" id="pricing">
+        <div class="premium-content">
+          <p class="eyebrow">Business model</p>
+          <h2>Premium memberships, challenge fees, and trainer payouts.</h2>
+          <p>
+            The project supports paid memberships, trainer-created programs, competitive challenge entry fees, prize pools,
+            and automated trainer revenue distribution through Stripe Connect.
+          </p>
+        </div>
+        <div class="premium-card">
+          <span class="card-label">Revenue streams</span>
+          <ul>
+            <li>Premium member subscriptions</li>
+            <li>Trainer-assigned workout plans</li>
+            <li>Paid challenge entry fees</li>
+            <li>Organizer-managed prize pools</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Fitness Challenge Community</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
